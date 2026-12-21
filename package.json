@@ -17,7 +17,7 @@
     "gray-matter": "^4.0.3",
     "marked": "^18.0.9",
     "next": "16.4.1",
-    "papaparse": "^5.5.4",
+    "papaparse": "^5.7.1",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "zod": "^4.6.7"
