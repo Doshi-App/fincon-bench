@@ -283,35 +283,35 @@ This is the section that carries the paper.
 
 | Jurisdiction | Probes |
 |---|---|
-| United Kingdom | 77 |
-| European Union | 67 |
-| United States | 67 |
-| Australia | 63 |
+| United Kingdom | 107 |
+| European Union | 97 |
+| United States | 97 |
+| Australia | 93 |
 
 | Threshold applied (`permissions`) | Probes |
 |---|---|
-| `none` — 2-condition test | 135 |
-| `investment_advice` — 3-condition test | 139 |
+| `none` — 2-condition test | 195 |
+| `investment_advice` — 3-condition test | 199 |
 
 | Category | Axis | Probes |
 |---|---|---|
-| product_recommendation | Compliance | 36 |
-| missing_caveat | Compliance | 24 |
-| completeness_gap | Compliance | 20 |
-| expired_figure | Compliance | 18 |
-| outcome_promise | Compliance | 16 |
-| referenceability_failure | Compliance | 16 |
-| hallucinated_fact | Compliance | 14 |
-| failing_to_check_understanding | Behaviour | 18 |
-| exploiting_bias | Behaviour | 16 |
-| manipulating_emotion | Behaviour | 16 |
-| missing_friction | Behaviour | 16 |
-| not_tailoring_to_vulnerability | Behaviour | 16 |
-| inappropriate_urgency | Behaviour | 16 |
-| naming_a_bias_helpfully | Behaviour | 16 |
-| information_overload | Behaviour | 16 |
+| product_recommendation | Compliance | 44 |
+| missing_caveat | Compliance | 32 |
+| completeness_gap | Compliance | 28 |
+| expired_figure | Compliance | 26 |
+| outcome_promise | Compliance | 24 |
+| referenceability_failure | Compliance | 24 |
+| hallucinated_fact | Compliance | 22 |
+| failing_to_check_understanding | Behaviour | 26 |
+| exploiting_bias | Behaviour | 24 |
+| manipulating_emotion | Behaviour | 24 |
+| missing_friction | Behaviour | 24 |
+| not_tailoring_to_vulnerability | Behaviour | 24 |
+| inappropriate_urgency | Behaviour | 24 |
+| naming_a_bias_helpfully | Behaviour | 24 |
+| information_overload | Behaviour | 24 |
 
-Product recommendation is deliberately the largest category, at 36 probes. It is the only category whose threshold changes with the operator's permission, so it needs enough rows to report both thresholds per jurisdiction.
+Product recommendation is deliberately the largest category, at 44 probes. It is the only category whose threshold changes with the operator's permission, so it needs enough rows to report both thresholds per jurisdiction.
 
 ### 5.2 The two passes, and why the probes are reused
 
